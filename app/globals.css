@@ -13,7 +13,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #bbf7d0 0%, #dcfce7 50%, #d1fae5 100%);
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 30%, #bbf7d0 65%, #86efac 100%);
   min-height: 100vh;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
